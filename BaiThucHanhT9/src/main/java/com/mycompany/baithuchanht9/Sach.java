@@ -10,7 +10,7 @@ import java.util.Scanner;
  *
  * @author PhamVanVu
  */
-public abstract class Sach {
+public abstract class Sach implements IThanhtien{
     protected String maSach;
     protected String ngayNhap;
     protected double donGia;
@@ -38,6 +38,4 @@ public abstract class Sach {
         System.out.printf("%-12s %-15s %-12.2f %-10d %-20s",
                 maSach, ngayNhap, donGia, soLuong, nhaXuatBan);
     }
-
-    public abstract double tinhThanhTien();
 }    

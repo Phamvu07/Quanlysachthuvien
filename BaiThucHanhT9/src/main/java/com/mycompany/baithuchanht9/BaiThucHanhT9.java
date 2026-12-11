@@ -68,6 +68,16 @@ public class BaiThucHanhT9 {
             s.xuat();
         }
     }
+    
+    public static void tinhTong() {
+        double tongTien = 0;
+        
+        for (Sach s : ds){
+            tongTien += s.tinhThanhTien();
+        }
+        
+        System.out.println("Tong tien sach: " + tongTien);
+    }
 
     public static void tinhTongThanhTien() {
         double tongSGK = 0;
@@ -132,6 +142,7 @@ public class BaiThucHanhT9 {
             System.out.println("3. Tinh tong thanh tien tung loai");
             System.out.println("4. Tinh trung binh don gia sach tham khao");
             System.out.println("5. Xuat sach giao khoa cua NXB X");
+            System.out.println("6. Tinh tong thanh tien tat ca sach");
             System.out.println("0. Thoat");
             System.out.print("Nhap lua chon: ");
 
@@ -156,6 +167,9 @@ public class BaiThucHanhT9 {
 
                 case 5:
                     xuatSachNhaXuatBanX();
+                    break;
+                case 6:
+                    tinhTong();
                     break;
 
                 case 0:
